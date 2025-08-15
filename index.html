@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Drop Vending</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Stars -->
+<div class="stars" id="stars"></div>
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="container">
+      <img src="assets/logo.png" alt="Cloud Drop Logo" class="logo" class="logo" style="width: 240px; filter: drop-shadow(0 0 25px #7ee0f7); background: transparent; mix-blend-mode: screen;">
+      <h1>Elevate Your Venue</h1>
+      <p>Modern vending. Seamless experience. Passive revenue.</p>
+      <div class="cta-buttons">
+        <a href="#contact">Become a Partner</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2 style="text-align: center; margin-bottom: 40px;">What We Do</h2>
+      <div style="display: grid; gap: 30px; background: rgba(255,255,255,0.02); padding: 40px; border-radius: 16px; box-shadow: 0 0 20px rgba(126, 224, 247, 0.05);">
+        <p><strong>Cloud Drop Vending</strong> brings sleek, wall-mounted vape vending machines to 19+ nightlife venues — helping clubs retain guests, drive revenue, and stay modern without staffing or shelf space.</p>
+        <p>Each machine is futuristic and compact, blending perfectly into high-energy environments and designed for quick, convenient access. Because age verification happens at the door, our machines are streamlined for high-flow use.</p>
+        <ul style="line-height: 2; padding-left: 1.2em;">
+          <li>🔧 Full setup, restocking, and maintenance</li>
+          <li>💸 10% passive revenue to your venue</li>
+          <li>🛠 Zero labor required from staff</li>
+          <li>🚀 A seamless upgrade to your club’s experience</li>
+        </ul>
+        <p>We handle everything — you collect your cut.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Machine Section -->
+  <section id="machine">
+    <div class="container" style="text-align: center;">
+      <div style="position: relative; display: inline-block;">
+        <img src="assets/vending.png" alt="Vending Machine" style="width: 360px; height: auto; border-radius: 12px; box-shadow: 0 0 20px rgba(126, 224, 247, 0.3); transition: transform 0.3s ease;" 
+          onmouseover="this.style.transform='scale(1.2)'; document.querySelectorAll('.dimension-label').forEach(el => el.style.opacity = 1);" 
+          onmouseout="this.style.transform='scale(1)'; document.querySelectorAll('.dimension-label').forEach(el => el.style.opacity = 0);">
+        <div class="dimension-label" style="position: absolute; top: 20px; left: -90px; background: rgba(0,0,0,0.7); padding: 6px 8px; border-radius: 6px; font-size: 0.9rem; opacity: 0; transition: opacity 0.3s ease;">H: 40.5"</div>
+        <div class="dimension-label" style="position: absolute; bottom: -40px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,0.7); padding: 6px 12px; border-radius: 6px; font-size: 0.9rem; opacity: 0; transition: opacity 0.3s ease;">W: 23.6"</div>
+        <div class="dimension-label" style="position: absolute; top: 20px; right: -90px; background: rgba(0,0,0,0.7); padding: 6px 8px; border-radius: 6px; font-size: 0.9rem; opacity: 0; transition: opacity 0.3s ease;">D: 10.2"</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Partner With Us</h2>
+      <p>If you manage or own a 19+ venue and want to bring Cloud Drop to your space, fill out the form below and we'll get in touch with you personally.</p>
+      <form action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="text" name="venue" placeholder="Club or Venue Name" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <textarea name="message" placeholder="Message or Questions"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>Cloud Drop Vending © 2025. All rights reserved.</p>
+  </footer>
+
+<!-- Vendor JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- Your JS (root, not /js/) -->
+<script src="script.js" defer></script>
+</body>
+</html>
